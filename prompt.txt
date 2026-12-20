@@ -1,0 +1,1 @@
+Funniest One-Line Alarm Clock Review: write the single funniest one-line review of your alarm clock, at most 140 characters, as a program (main.py) that writes the text to entry.txt in $MAKEFUN_OUTPUT_DIR.
